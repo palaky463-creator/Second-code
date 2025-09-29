@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Adina Institute of Science and Technology - Premier engineering college offering world-class education in technology and science. Join us for a transformative learning experience.">
+    <meta name="keywords" content="engineering college, science and technology, Adina Institute, technical education, engineering courses, computer science, mechanical engineering, civil engineering">
+    <meta name="author" content="Adina Institute of Science and Technology">
+    <title>Adina Institute of Science and Technology | Premier Engineering College</title>
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Adina Institute of Science and Technology">
+    <meta property="og:description" content="Premier engineering college offering world-class education in technology and science.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://adina-institute.edu">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Adina Institute</h1>
+                    <span class="tagline">of Science & Technology</span>
+                </div>
+                <nav class="navbar">
+                    <ul class="nav-menu">
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle">About <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="about.html">About Us</a></li>
+                                <li><a href="vision-mission.html">Vision & Mission</a></li>
+                                <li><a href="leadership.html">Leadership</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle">Courses <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="courses.html">All Courses</a></li>
+                                <li><a href="btech-cse.html">B.Tech CSE</a></li>
+                                <li><a href="btech-me.html">B.Tech Mechanical</a></li>
+                                <li><a href="btech-ce.html">B.Tech Civil</a></li>
+                                <li><a href="mtech-cse.html">M.Tech CSE</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle">Departments <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="departments.html">All Departments</a></li>
+                                <li><a href="cse-dept.html">Computer Science</a></li>
+                                <li><a href="me-dept.html">Mechanical Engineering</a></li>
+                                <li><a href="ce-dept.html">Civil Engineering</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle">Faculty <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="faculty.html">Our Faculty</a></li>
+                                <li><a href="faculty-profiles.html">Faculty Profiles</a></li>
+                                <li><a href="achievements.html">Achievements</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="campus-life.html">Campus Life</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="placement.html">Placements</a></li>
+                        <li><a href="news-events.html">News & Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide active">
+                <img src="images/slider1.jpg" alt="Adina Institute Campus">
+                <div class="slide-content">
+                    <h2>Welcome to Adina Institute</h2>
+                    <p>Empowering Future Engineers with Excellence in Education</p>
+                    <div class="hero-buttons">
+                        <a href="admissions.html" class="btn btn-primary">Apply Now</a>
+                        <a href="about.html" class="btn btn-secondary">Know More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="images/slider2.jpg" alt="Modern Laboratories">
+                <div class="slide-content">
+                    <h2>State-of-the-Art Laboratories</h2>
+                    <p>Advanced Learning Environment for Practical Excellence</p>
+                    <div class="hero-buttons">
+                        <a href="admissions.html" class="btn btn-primary">Apply Now</a>
+                        <a href="about.html" class="btn btn-secondary">Know More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="images/slider3.jpg" alt="Campus Life">
+                <div class="slide-content">
+                    <h2>Vibrant Campus Life</h2>
+                    <p>Holistic Development Beyond Academics</p>
+                    <div class="hero-buttons">
+                        <a href="admissions.html" class="btn btn-primary">Apply Now</a>
+                        <a href="about.html" class="btn btn-secondary">Know More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+            <button class="next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </section>
+
+    <!-- News Ticker -->
+    <section class="news-ticker">
+        <div class="container">
+            <div class="ticker-content">
+                <span class="ticker-label">Latest News:</span>
+                <div class="ticker-text">
+                    <div class="ticker-wrapper">
+                        <p>Admissions Open for 2024-25 Academic Year | Tech Fest 2024 Scheduled for March | New AI & ML Lab Inaugurated | 95% Placement Record Achieved</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="container">
+            <h2 class="section-title">Why Choose Adina Institute?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>AICTE Accredited</h3>
+                    <p>Recognized by AICTE and affiliated to state technical university, ensuring quality education standards.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Experienced Faculty</h3>
+                    <p>Highly qualified and experienced faculty members with industry exposure and research background.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Modern Laboratories</h3>
+                    <p>State-of-the-art labs equipped with latest technology and tools for practical learning.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Excellent Placements</h3>
+                    <p>Strong industry connections with 95% placement record in top companies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses-section">
+        <div class="container">
+            <h2 class="section-title">Our Courses</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="images/cse-course.jpg" alt="Computer Science Engineering">
+                        <div class="course-overlay">
+                            <h3>B.Tech Computer Science</h3>
+                            <p>4 Years | 120 Seats</p>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Computer Science Engineering</h3>
+                        <p>Specializations in AI, ML, Data Science, and Cyber Security</p>
+                        <a href="btech-cse.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="images/me-course.jpg" alt="Mechanical Engineering">
+                        <div class="course-overlay">
+                            <h3>B.Tech Mechanical</h3>
+                            <p>4 Years | 90 Seats</p>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Mechanical Engineering</h3>
+                        <p>Advanced manufacturing, robotics, and thermal systems</p>
+                        <a href="btech-me.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="images/ce-course.jpg" alt="Civil Engineering">
+                        <div class="course-overlay">
+                            <h3>B.Tech Civil</h3>
+                            <p>4 Years | 90 Seats</p>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Civil Engineering</h3>
+                        <p>Infrastructure development and sustainable construction</p>
+                        <a href="btech-ce.html" a class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section class="departments-section">
+        <div class="container">
+            <h2 class="section-title">Our Departments</h2>
+            <div class="departments-grid">
+                <div class="department-card">
+                    <div class="dept-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>Computer Science</h3>
+                    <p>Leading department with focus on emerging technologies and research.</p>
+                    <a href="cse-dept.html" class="btn btn-outline">Explore</a>
+                </div>
+                <div class="department-card">
+                    <div class="dept-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Mechanical Engineering</h3>
+                    <p>Excellence in design, manufacturing, and thermal engineering.</p>
+                    <a href="me-dept.html" class="btn btn-outline">Explore</a>
+                </div>
+                <div class="department-card">
+                    <div class="dept-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Civil Engineering</h3>
+                    <p>Building future infrastructure with sustainable practices.</p>
+                    <a href="ce-dept.html" class="btn btn-outline">Explore</a>
+                </div>
+                <div class="department-card">
+                    <div class="dept-icon">
+                        <i class="fas fa-atom"></i>
+                    </div>
+                    <h3>Applied Sciences</h3>
+                    <p>Strong foundation in physics, chemistry, and mathematics.</p>
+                    <a href="applied-sciences.html" class="btn btn-outline">Explore</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">What Our Students Say</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial active">
+                    <div class="testimonial-content">
+                        <p>"Adina Institute provided me with excellent technical education and practical exposure. The faculty support and industry connections helped me secure a great placement."</p>
+                        <div class="testimonial-author">
+                            <img src="images/student1.jpg" alt="Student 1">
+                            <div class="author-info">
+                                <h4>Rahul Sharma</h4>
+                                <p>B.Tech CSE, 2023 | Placed at Google</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"The infrastructure and lab facilities at Adina are world-class. I got hands-on experience with latest technologies which prepared me for industry challenges."</p>
+                        <div class="testimonial-author">
+                            <img src="images/student2.jpg" alt="Student 2">
+                            <div class="author-info">
+                                <h4>Priya Patel</h4>
+                                <p>B.Tech ME, 2022 | Placed at Tesla</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"The campus life at Adina is vibrant with numerous technical and cultural events. It helped me develop both technical and soft skills."</p>
+                        <div class="testimonial-author">
+                            <img src="images/student3.jpg" alt="Student 3">
+                            <div class="author-info">
+                                <h4>Amit Kumar</h4>
+                                <p>B.Tech CE, 2023 | Placed at L&T</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-controls">
+                <button class="prev-testimonial" onclick="changeTestimonial(-1)"><i class="fas fa-chevron-left"></i></button>
+                <button class="next-testimonial" onclick="changeTestimonial(1)"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placement Section -->
+    <section class="placement-section">
+        <div class="container">
+            <h2 class="section-title">Our Recruiters</h2>
+            <div class="placement-stats">
+                <div class="stat-item">
+                    <h3>95%</h3>
+                    <p>Placement Rate</p>
+                </div>
+                <div class="stat-item">
+                    <h3>500+</h3>
+                    <p>Companies Visited</p>
+                </div>
+                <div class="stat-item">
+                    <h3>12 LPA</h3>
+                    <p>Highest Package</p>
+                </div>
+                <div class="stat-item">
+                    <h3>6.5 LPA</h3>
+                    <p>Average Package</p>
+                </div>
+            </div>
+            <div class="recruiters-logos">
+                <div class="logo-item">
+                    <img src="images/tcs-logo.png" alt="TCS">
+                </div>
+                <div class="logo-item">
+                    <img src="images/infosys-logo.png" alt="Infosys">
+                </div>
+                <div class="logo-item">
+                    <img src="images/wipro-logo.png" alt="Wipro">
+                </div>
+                <div class="logo-item">
+                    <img src="images/accenture-logo.png" alt="Accenture">
+                </div>
+                <div class="logo-item">
+                    <img src="images/amazon-logo.png" alt="Amazon">
+                </div>
+                <div class="logo-item">
+                    <img src="images/microsoft-logo.png" alt="Microsoft">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Preview -->
+    <section class="gallery-preview">
+        <div class="container">
+            <h2 class="section-title">Campus Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/gallery1.jpg" alt="Main Building">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery2.jpg" alt="Laboratory">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery3.jpg" alt="Library">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery4.jpg" alt="Sports Complex">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="gallery.html" class="btn btn-primary">View Full Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="faculty.html">Faculty</a></li>
+                        <li><a href="placement.html">Placements</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Important Links</h3>
+                    <ul>
+                        <li><a href="downloads.html">Downloads</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="policies.html">Policies</a></li>
+                        <li><a href="naac.html">NAAC</a></li>
+                        <li><a href="aicte.html">AICTE</a></li>
+                        <li><a href="anti-ragging.html">Anti-Ragging</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Adina Nagar, Tech City, State - 123456</p>
+                        <p><i class="fas fa-phone"></i> +91-123-456-7890</p>
+                        <p><i class="fas fa-envelope"></i> info@adina-institute.edu</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sat: 9AM - 5PM</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get latest updates and news</p>
+                    <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Adina Institute of Science and Technology. All rights reserved.</p>
+                <p>Designed & Developed by Adina IT Team</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/news-ticker.js"></script>
+    <script src="js/testimonials.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>
